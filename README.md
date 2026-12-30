@@ -6,7 +6,7 @@ The catalogue keeps sources, review states and gaps alongside the information. P
 
 ## Releases
 
-[Browse releases](https://github.com/saiko-app/catalogue/releases) or read the [release index](releases/README.md) for assets, provenance and corrections. The first release, [`catalogue-1`](https://github.com/saiko-app/catalogue/releases/tag/catalogue-1), was published on 28 November 2026.
+[Browse releases](https://github.com/usesaiko/catalogue/releases) or read the [release index](releases/README.md) for assets, provenance and corrections. The current release is [`catalogue-4`](https://github.com/usesaiko/catalogue/releases/tag/catalogue-4).
 
 Saiko 3 updates the primary SQLite catalogue using `manifest.json` and `catalogue.sqlite`. The update is unsigned and uses GitHub over HTTPS. Separately licensed TripSit files are distributed alongside those update assets. See the [update format](spec/update-v1.md) and [database schema](spec/catalogue-schema-v1.md).
 
