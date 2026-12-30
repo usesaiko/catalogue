@@ -1,5 +1,9 @@
 # Catalogue releases
 
+## catalogue-4
+
+Published on 29 December 2026 on `usesaiko/catalogue`. Sequence 4, schema 1. See the [release page](https://github.com/usesaiko/catalogue/releases/tag/catalogue-4) for the catalogue version, assets and notices.
+
 ## catalogue-1
 
 Published on 28 November 2026. Sequence 1, schema 1. See the [release page](https://github.com/saiko-app/catalogue/releases/tag/catalogue-1) for the catalogue version, assets and notices.
